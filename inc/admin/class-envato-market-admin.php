@@ -637,7 +637,7 @@ if ( ! class_exists( 'Envato_Market_Admin' ) && class_exists( 'Envato_Market' ) 
 				if ( ! empty( $option['notices'] ) ) {
 					self::delete_transients();
 
-					// Show succes notice.
+					// Show success notice.
 					if ( isset( $option['notices']['success'] ) ) {
 						add_action(
 							( ENVATO_MARKET_NETWORK_ACTIVATED ? 'network_' : '' ) . 'admin_notices',
@@ -924,7 +924,7 @@ if ( ! class_exists( 'Envato_Market_Admin' ) && class_exists( 'Envato_Market' ) 
 			$response = envato_market()->api()->request( 'https://api.envato.com/whoami' );
 
 			if ( is_wp_error( $response ) && ( $response->get_error_code() === 'http_error' || $response->get_error_code() == 500 ) ) {
-				$this->store_additional_error_debug_information( 'An error occured checking token permissions', $response->get_error_message(), $response->get_error_data() );
+				$this->store_additional_error_debug_information( 'An error occurred checking token permissions', $response->get_error_message(), $response->get_error_data() );
 				$notice = 'http_error';
 			} elseif ( is_wp_error( $response ) || ! isset( $response['scopes'] ) || ! is_array( $response['scopes'] ) ) {
 				$this->store_additional_error_debug_information( 'No scopes found in API response message', $response->get_error_message(), $response->get_error_data() );

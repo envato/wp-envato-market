@@ -17,7 +17,7 @@
 				<li>Confirm the old <code>Envato Toolkit</code> plugin is not installed.</li>
 				<li>Confirm the latest version of WordPress is installed.</li>
 				<li>Confirm the latest version of the <a href="https://envato.com/market-plugin/" target="_blank">Envato Market</a> plugin is installed.</li>
-				<li>Try creating a new API token has from the <a href="<?php echo envato_market()->admin()->get_generate_token_url(); ?>" target="_blank">build.envato.com</a> website - ensure only the following permissions have been granted
+				<li>Try creating a new API token from the <a href="<?php echo envato_market()->admin()->get_generate_token_url(); ?>" target="_blank">build.envato.com</a> website - ensure only the following permissions have been granted
 					<ul>
 						<li>View and search Envato sites</li>
 						<li>Download your purchased items</li>
