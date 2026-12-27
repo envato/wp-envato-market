@@ -1,7 +1,7 @@
 /* global _envatoMarket, tb_click */
 
 /**
- * Envato Market sripts.
+ * Envato Market scripts.
  *
  * @since 1.0.0
  */

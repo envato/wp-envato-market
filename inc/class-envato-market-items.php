@@ -471,7 +471,7 @@ if ( ! class_exists( 'Envato_Market_Items' ) ) :
 		 *
 		 * Strip all HTML tags including script and style & then decode the
 		 * HTML entities so `&amp;` will equal `&` in the value check and
-		 * finally lower case the entire string. This is required becuase some
+		 * finally lower case the entire string. This is required because some
 		 * themes & plugins add a link to the Author field or ambersands to the
 		 * names, or change the case of their files or names, which will not match
 		 * the saved value in the database causing a false negative.
